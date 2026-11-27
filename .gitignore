@@ -1,0 +1,9 @@
+# Projects
+projects
+
+# Codex
+.codex
+
+# Vim
+*~
+*.swp
